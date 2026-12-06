@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Even or Odd Number Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="panel" aria-labelledby="page-heading">
+      <h1 id="page-heading">Even or Odd Number Checker</h1>
+
+      <form id="checkerForm" class="checker-form" novalidate>
+        <label for="numberInput" class="input-label">Enter a whole number</label>
+        <div class="input-row">
+          <input
+            type="text"
+            id="numberInput"
+            name="numberInput"
+            inputmode="numeric"
+            placeholder="e.g. 5, 10, 0, -8"
+            autocomplete="off"
+          >
+          <button type="submit" id="checkButton" class="btn-primary">Check</button>
+        </div>
+      </form>
+
+      <div id="resultBox" class="result-box" role="status" aria-live="polite">
+        <p class="result-placeholder">Result will appear here.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
